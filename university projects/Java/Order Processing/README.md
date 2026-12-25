@@ -26,18 +26,16 @@ Java, object-oriented programming, inheritance, collections, file I/O, and custo
 
 ## Run locally
 
-Install a JDK (Java 17 or later is recommended). From this project's folder, run the following in macOS/Linux or Git Bash:
+Use **JDK 17 or later**. Open a terminal in this project's folder and run:
 
 ```sh
-mkdir -p src/main/Java/Project1_6680091 out
-cp products.txt src/main/Java/Project1_6680091/product.txt
-cp installments.txt src/main/Java/Project1_6680091/installment.txt
-cp orders.txt src/main/Java/Project1_6680091/order.txt
 javac -d out NewMain.java
-java -cp out Project1_6680091.NewMain
+java -cp out orderprocessing.NewMain
 ```
 
-The preparation commands match the original hard-coded paths and singular filenames. Keep the working directory set to this project's folder. To try the error dataset, copy `orders_errors.txt` to `src/main/Java/Project1_6680091/order.txt` and run again.
+The program reads `products.txt`, `installments.txt`, and `orders.txt` directly from this folder. No file copies or extra source folders are needed. To try the supplied error dataset, temporarily replace the contents of `orders.txt` with `orders_errors.txt`, then restore the original afterward.
+
+The Java package is `orderprocessing`. Package names cannot contain spaces, so it uses the project name in lowercase without spaces. Keep the working directory set to `Order Processing` when running from a terminal or IDE.
 
 ## Coursework credits
 

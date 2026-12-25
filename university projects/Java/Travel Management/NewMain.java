@@ -5,7 +5,7 @@
     Theresa Rujipatanakul      6680211
     Wipavee Buttayothee        6680655
  */
-package Project2_6680091;
+package travelmanagement;
 
 import java.io.*;
 import java.util.*;
@@ -338,8 +338,8 @@ public class NewMain {
     }
 
     public File OpenFile() {
-        String path = "src/main/Java/Project2_6680091/";
-        String fileName = "config.txt";
+        String path = "./";
+        String fileName = "config_1.txt";
         Scanner input = new Scanner(System.in);
 
         boolean opensuccess = false;

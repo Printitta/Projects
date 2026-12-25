@@ -29,18 +29,16 @@ Java, Swing, AWT, event listeners, object-oriented programming, and the Java Sou
 
 ## Run locally
 
-Use JDK 17 or later and a graphical desktop environment. If you cloned this repository, install Git LFS and run `git lfs pull` to retrieve the full demonstration video.
-
-From this project's folder, run the following in macOS/Linux or Git Bash:
+Use **JDK 17 or later** and a graphical desktop environment. Open a terminal in this project's folder and run:
 
 ```sh
-mkdir -p src/main/java/Project3_6680091/resources out
-cp -R resources/. src/main/java/Project3_6680091/resources/
 javac -d out *.java
-java -cp out Project3_6680091.MainApplication
+java -cp out bartendersimulatorgame.MainApplication
 ```
 
-The resource copy matches the original hard-coded asset path. Keep the working directory set to this project's folder.
+The game reads images and sounds directly from `resources/`. No resource copies or extra source folders are needed. The optional demonstration video uses Git LFS; run `git lfs pull` after cloning to download it.
+
+The Java package is `bartendersimulatorgame`. Package names cannot contain spaces, so it uses the project name in lowercase without spaces. Keep the working directory set to `Bartender Simulator Game` when running from a terminal or IDE.
 
 ## Controls
 
@@ -53,12 +51,6 @@ The resource copy matches the original hard-coded asset path. Keep the working d
 7. Press **Esc** to return to the start screen during gameplay.
 
 ## Existing limitations
-
-The original code references `selectGlass.png`, while the supplied file is named `SelectGlass.png`. On case-sensitive filesystems, create a matching copy before launching:
-
-```sh
-cp src/main/java/Project3_6680091/resources/baseitem/SelectGlass.png src/main/java/Project3_6680091/resources/baseitem/selectGlass.png
-```
 
 The Random theme option passes display names instead of resource folder names in the original code. Choose one of the four named themes for the intended asset paths.
 

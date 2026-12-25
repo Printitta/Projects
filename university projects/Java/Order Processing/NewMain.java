@@ -1,4 +1,4 @@
-package Project1_6680091;
+package orderprocessing;
 
 import java.io.*;
 import java.util.*;
@@ -25,7 +25,7 @@ class Myfile {
     String filepath;
 
     public String createFile(String fileName) {
-        String path = "src/main/Java/Project1_6680091/";
+        String path = "./";
         Scanner input = new Scanner(System.in);
 
         boolean opensuccess = false;
@@ -476,19 +476,19 @@ public class NewMain {
 
         Myfile confile = new Myfile();
 
-        String info = confile.createFile("product.txt");
+        String info = confile.createFile("products.txt");
         ArrayList<Product> productList = new ArrayList<>();
         Product p = new Product();
         p.ReadProduct(info, productList);
         System.out.println();
 
-        info = confile.createFile("installment.txt");
+        info = confile.createFile("installments.txt");
         ArrayList<Installment> Installment_plan = new ArrayList<>();
         Installment in = new Installment();
         in.ReadInstallment(info, Installment_plan);
         System.out.println();
 
-        info = confile.createFile("order.txt");
+        info = confile.createFile("orders.txt");
         ArrayList<Order> Myorder = new ArrayList<>();
         ArrayList<Customer> Mycustomer = new ArrayList<>();
         Order o = new Order();

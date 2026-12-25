@@ -1,4 +1,4 @@
-package Project3_6680091;
+package bartendersimulatorgame;
 
 import javax.swing.*;
 import java.awt.event.MouseEvent;

@@ -29,16 +29,16 @@ Keep the comma-separated configuration format when editing values. Random arriva
 
 ## Run locally
 
-Use JDK 17 or later; the code uses the two-argument `Random.nextInt` API. From this project's folder, run the following in macOS/Linux or Git Bash:
+Use **JDK 17 or later**. Open a terminal in this project's folder and run:
 
 ```sh
-mkdir -p src/main/Java/Project2_6680091 out
-cp config_1.txt src/main/Java/Project2_6680091/config.txt
 javac -d out NewMain.java
-java -cp out Project2_6680091.NewMain
+java -cp out travelmanagement.NewMain
 ```
 
-The preparation commands match the original hard-coded configuration path. Keep the working directory set to this project's folder. Edit the copied `config.txt` to change a subsequent simulation.
+The program reads `config_1.txt` directly from this folder. Edit that file to change the simulation parameters. No file renaming or extra source folders are needed.
+
+The Java package is `travelmanagement`. Package names cannot contain spaces, so it uses the project name in lowercase without spaces. Keep the working directory set to `Travel Management` when running from a terminal or IDE.
 
 ## Coursework credits
 

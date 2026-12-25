@@ -1,4 +1,4 @@
-package Project3_6680091;
+package bartendersimulatorgame;
 
 import java.awt.Image;
 import javax.sound.sampled.AudioInputStream;
@@ -8,7 +8,7 @@ import javax.sound.sampled.FloatControl;
 import javax.swing.ImageIcon;
 
 interface MyConstants {
-    static final String PATH           = "src/main/java/Project3_6680091/resources/";
+    static final String PATH           = "resources/";
     static final String BASEPATH       = PATH + "baseitem/";
     static final String FILE_BG        = "/bg.png";
     static final String FILE_RS        = "/rs.png";
@@ -70,7 +70,7 @@ interface MyConstants {
     static final String EXITBUTTON = BASEPATH + "ExitButton.png";
     static final String STARTFRAME = BASEPATH + "StartFrame.png";
     static final String STARTBUTTON = BASEPATH + "StartButton.png";
-    static final String SELECTGLASS = BASEPATH + "selectGlass.png";
+    static final String SELECTGLASS = BASEPATH + "SelectGlass.png";
 
     
 }
