@@ -1,0 +1,13 @@
+# University Projects
+
+University coursework organized by programming language.
+
+## Java
+
+| Project | Overview |
+| --- | --- |
+| [Order Processing](Java/Order%20Processing/) | Console application for orders, customer rewards, installment payments, and sales summaries |
+| [Travel Management](Java/Travel%20Management/) | Multithreaded simulation of travel agencies, tours, and destinations |
+| [Bartender Simulator Game](Java/Bartender%20Simulator%20Game/) | Swing game with drink mixing, themed settings, sound, and scoring |
+
+Each project includes its own setup instructions and retains its original Java package name and coursework credits.
