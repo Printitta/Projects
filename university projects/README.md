@@ -11,3 +11,7 @@ University coursework organized by programming language.
 | [Bartender Simulator Game](Java/Bartender%20Simulator%20Game/) | Swing game with drink mixing, themed settings, sound, and scoring |
 
 Each project includes its own setup instructions and uses a descriptive Java package name and preserves its original coursework credits.
+
+## Other University Projects
+
+- [Blush Booth](https://github.com/MindPang/Blush-Booth) — View the project repository.
