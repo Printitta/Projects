@@ -14,4 +14,4 @@ Each project includes its own setup instructions and uses a descriptive Java pac
 
 ## Other University Projects
 
-- [Blush Booth](https://github.com/MindPang/Blush-Booth) — View the project repository.
+- [Blush Booth](https://github.com/MindPang/Blush-Booth) — A real-time virtual makeup try-on app for webcam video and photos, using computer vision and deep learning.
