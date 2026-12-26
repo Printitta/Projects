@@ -1,3 +1,6 @@
 [submodule "university projects/Blush Booth"]
 	path = university projects/Blush Booth
 	url = https://github.com/MindPang/Blush-Booth.git
+[submodule "Little Chapters"]
+	path = Little Chapters
+	url = https://github.com/Printitta/little-chapters.git
