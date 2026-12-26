@@ -16,7 +16,7 @@ A web app for planning and writing stories in English and Thai. It has a chapter
 
 | Project | What it does | Tools |
 | --- | --- | --- |
-| [Credit Card Approval Prediction](Credit%20Card%20Approval%20Prediction/) | Predicts good and bad clients from very unbalanced data | Python, pandas, XGBoost |
+| [Credit Card Approval Prediction](Credit%20Card%20Approval%20Prediction/) | Predicts which customers will pay 60+ days late, comparing application details with payment history | Python, pandas, scikit-learn |
 | [Lifestyle and Health Risk Prediction](Lifestyle%20and%20Health%20Risk%20Prediction/) | Predicts health risk from daily habits, using synthetic data | Python, scikit-learn |
 | [E-Commerce Data Analysis](E-Commerce%20Data%20Analysis/) | Six dashboards on sales, customers, products, stores, payments, and time | Tableau |
 | [Telco Customer Churn & Revenue Loss](Telco%20Customer%20Churn%20%26%20Revenue%20Loss%20Analysis/) | Shows which customers leave and what that costs | Tableau |
