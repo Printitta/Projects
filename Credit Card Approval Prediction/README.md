@@ -23,6 +23,7 @@ Tested on 7,292 applicants, of whom only 33 were bad clients.
 | --- | --- |
 | Accuracy | 99.4% |
 | ROC-AUC | 0.62 |
+| ROC-AUC, 5-fold cross-validation | 0.62 |
 | Bad clients found | 3 of 33 |
 | Good clients wrongly rejected | 12 of 7,259 |
 

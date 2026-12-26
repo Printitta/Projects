@@ -36,4 +36,4 @@ Always guessing "high risk" would score 70.8%. A score this high is likely becau
 
 1. Install the libraries: `pip install jupyter pandas matplotlib seaborn scikit-learn`
 2. Run `Life_cleaning_visualization.ipynb` to explore the data.
-3. In `Life_Prediction.ipynb`, change the path in `pd.read_csv(...)` to the CSV file in this folder, then run it.
+3. Run `Life_Prediction.ipynb` to train and test the model.

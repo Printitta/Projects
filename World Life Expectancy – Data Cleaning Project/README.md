@@ -28,4 +28,3 @@ The table went from 2,941 to 2,938 rows. The clean file has no duplicates, and n
 
 1. Import the original CSV into MySQL as `world_life_expectancy`. Remove spaces from the column names, for example `Lifeexpectancy`.
 2. Run the queries in order. Each `SELECT` shows the problem before the change is made.
-3. Skip the `UPDATE` marked `-- error`, because MySQL does not allow that form. Instead, run the join `UPDATE` below it twice: once as written, and once with `'Developed'` changed to `'Developing'`.
