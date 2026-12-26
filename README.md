@@ -1,20 +1,50 @@
-This repository contains a collection of data analytics, data science, and full-stack projects demonstrating my skills in data analysis, visualization, and application development.
-Each folder represents an individual project with its own dataset, notebooks, code, and documentation.
+# Projects
 
-## Little Chapters — Writing Workspace
+A collection of my work in data analysis, machine learning, and web development. Each folder has its own README with the goal, method, and results.
+
+## Featured: Little Chapters
 
 A web app for planning and writing stories in English and Thai. It has a chapter editor with autosave, a drag-and-drop story board, character profiles, a deadline calendar, and a 3D bookshelf. Visitors can try it without an account.
 
-- **Technologies:** Python, Flask, PostgreSQL (Neon), Clerk, JavaScript, and CSS.
-- **Explore:** [Project repository](https://github.com/Printitta/little-chapters) · [Web demo](https://little-chapters.onrender.com)
+**Built with:** Python, Flask, PostgreSQL (Neon), Clerk, JavaScript, CSS
 
-## University Projects
+[Try it live](https://little-chapters.onrender.com) · [Code](https://github.com/Printitta/little-chapters)
 
-Explore the [Java university projects](university%20projects/README.md): Order Processing, Travel Management, and Bartender Simulator Game.
+*The free server sleeps when idle, so the first visit can take about a minute.*
 
-### Blush Booth — Virtual Makeup Try-On
+## Data analysis and machine learning
 
-A real-time virtual makeup application that lets users try lipstick, blush, eyeshadow, foundation, and hair colour using a webcam or photo. It combines face detection, facial landmarks, and face parsing to place makeup on facial regions, with browser and OpenCV interfaces.
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [Credit Card Approval Prediction](Credit%20Card%20Approval%20Prediction/) | Predicts good and bad clients from very unbalanced data | Python, pandas, XGBoost |
+| [Lifestyle and Health Risk Prediction](Lifestyle%20and%20Health%20Risk%20Prediction/) | Predicts health risk from daily habits, using synthetic data | Python, scikit-learn |
+| [E-Commerce Data Analysis](E-Commerce%20Data%20Analysis/) | Six dashboards on sales, customers, products, stores, payments, and time | Tableau |
+| [Telco Customer Churn & Revenue Loss](Telco%20Customer%20Churn%20%26%20Revenue%20Loss%20Analysis/) | Shows which customers leave and what that costs | Tableau |
+| [World Life Expectancy](World%20Life%20Expectancy%20%E2%80%93%20Data%20Cleaning%20Project/) | Removes duplicates and fills missing values | MySQL |
 
-- **Technologies:** Python, OpenCV, PyTorch, YOLOv8n, and U-Net.
-- **Explore:** [Project repository](https://github.com/MindPang/Blush-Booth) · [Web demo](https://blush-booth.netlify.app)
+See all my interactive dashboards on [Tableau Public](https://public.tableau.com/app/profile/printitta.tangpongsirikul/vizzes).
+
+## AI chatbot
+
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [Skincare Product Recommendation Chatbot](Skincare%20Product%20Recommendation%20Chatbot/) | Recommends products from a live product sheet | Voiceflow, Make.com, Google Sheets, GPT |
+
+## University projects
+
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [Blush Booth](https://github.com/MindPang/Blush-Booth) ([demo](https://blush-booth.netlify.app)) | Real-time virtual makeup try-on with a webcam or photo | Python, PyTorch, OpenCV, YOLOv8n, U-Net |
+| [Order Processing](university%20projects/Java/Order%20Processing/) | Orders, loyalty discounts, and installment payments | Java |
+| [Travel Management](university%20projects/Java/Travel%20Management/) | Multithreaded simulation of agencies, tours, and destinations | Java threads |
+| [Bartender Simulator Game](university%20projects/Java/Bartender%20Simulator%20Game/) | Drink-mixing game with themes, sound, and scoring | Java Swing |
+
+The Java projects are group coursework. Credits are kept in each folder.
+
+## Download
+
+Little Chapters and Blush Booth are linked from their own repositories. To download everything:
+
+```sh
+git clone --recurse-submodules https://github.com/Printitta/Projects.git
+```
