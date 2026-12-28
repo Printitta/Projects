@@ -1,0 +1,158 @@
+{
+  "name": "Hotel Insights Olive and Clay Segments",
+  "dataColors": [
+    "#65734B",
+    "#A96649",
+    "#9C9584",
+    "#B69A79",
+    "#7C8980",
+    "#C5BDAE",
+    "#4D5938",
+    "#8A4F36",
+    "#B4B99F",
+    "#D2BAA6",
+    "#85958D",
+    "#B8B0A0"
+  ],
+  "background": "#F5F1E8",
+  "foreground": "#353D32",
+  "tableAccent": "#A96649",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "color": {
+              "solid": {
+                "color": "#353D32"
+              }
+            },
+            "fontSize": 12
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6A675C"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6A675C"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#6A675C"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#353D32"
+              }
+            },
+            "fontSize": 26
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#6A675C"
+              }
+            },
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontSize": 10
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "textSize": 11,
+            "fontColor": {
+              "solid": {
+                "color": "#353D32"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#FFFCF6"
+              }
+            }
+          }
+        ],
+        "date": [
+          {
+            "textSize": 10,
+            "fontColor": {
+              "solid": {
+                "color": "#353D32"
+              }
+            },
+            "hideDatePickerButton": true
+          }
+        ]
+      }
+    },
+    "decompositionTreeVisual": {
+      "*": {
+        "levelHeader": [
+          {
+            "levelHeaderBackgroundColor": {
+              "solid": {
+                "color": "#00000000"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

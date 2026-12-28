@@ -1,0 +1,27 @@
+# Power BI local settings and model cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/editorSettings.json
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office files and duplicate visual conflict copies
+~$*
+**/visual [0-9]*.json
+
+# Local build dependencies and generated archives
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+
+# Not published: browser preview and working notes
+preview/
+docs/history/
+docs/validation/
+docs/manual_segment_colors.json
+docs/CHANNEL_SELECTION.md
+docs/MANUAL_DRILL_RESTORED.md

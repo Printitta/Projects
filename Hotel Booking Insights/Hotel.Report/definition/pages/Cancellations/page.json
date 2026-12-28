@@ -1,0 +1,1296 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "Cancellations",
+  "displayName": "Cancellations",
+  "displayOption": "FitToPage",
+  "width": 1600,
+  "height": 900,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F1E8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual15",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual17",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual18",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual16",
+      "target": "CoastalLeadSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual08",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual06",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual07",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual09",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual13",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CoastalLeadSummary",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual12",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual10",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual19",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual21",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual20",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CancellationsVisual11",
+      "target": "CancellationsNoShowRate",
+      "type": "DataFilter"
+    }
+  ]
+}

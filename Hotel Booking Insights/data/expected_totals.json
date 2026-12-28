@@ -1,0 +1,30 @@
+{
+  "bookings": 119390,
+  "completed_stays": 75166,
+  "cancellation_flags": 44224,
+  "canceled_status": 43017,
+  "no_shows": 1207,
+  "cancellation_rate": 0.37041628277075134,
+  "sum_adr": "12157617.60",
+  "average_booked_adr": 101.83112153446687,
+  "booked_nights": 409257,
+  "room_changes": 14917,
+  "hotels": {
+    "Resort Hotel": 40060,
+    "City Hotel": 79330
+  },
+  "channel_groups": {
+    "Other segments": 38694,
+    "Online": 56477,
+    "Offline": 24219
+  },
+  "missing_children": 4,
+  "unknown_country": 488,
+  "zero_night_bookings": 715,
+  "negative_adr": 1,
+  "arrival_min": "2015-07-01",
+  "arrival_max": "2017-08-31",
+  "prepared_csv_sha256": "bb1060c2424c72f6e781f4b2fa0c86f28a653a0ebb230bb2e0128ec3a404109e",
+  "source_csv_sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06",
+  "native_visuals": 137
+}

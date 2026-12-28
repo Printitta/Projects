@@ -1,0 +1,1753 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "Details",
+  "displayName": "Booking details",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "BookingFilterHotel",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Hotel"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterChannelGroup",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ChannelGroup"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "b",
+              "Entity": "Bookings",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "b"
+                          }
+                        },
+                        "Property": "ChannelGroup"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Other segments'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterMarketSegment",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "MarketSegment"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "b",
+              "Entity": "Bookings",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "b"
+                          }
+                        },
+                        "Property": "MarketSegment"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Groups'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterDistributionChannel",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "DistributionChannel"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "b",
+              "Entity": "Bookings",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "b"
+                          }
+                        },
+                        "Property": "DistributionChannel"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'TA/TO'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterReservedRoom",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ReservedRoom"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterAssignedRoom",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "AssignedRoom"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterStatus",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Status"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterCustomerType",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "CustomerType"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterCountry",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Country"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterYear",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Year"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterYearMonth",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "YearMonth"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterArrivalDate",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ArrivalDate"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterBookingID",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "BookingID"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterLeadBand",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "LeadBand"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterChannelStatus",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ChannelStatus"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "BookingFilterRoomChanged",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "RoomChanged"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "BookingDetailBinding",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "BookingContextHotel",
+        "boundFilter": "BookingFilterHotel",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Hotel"
+          }
+        }
+      },
+      {
+        "name": "BookingContextChannelGroup",
+        "boundFilter": "BookingFilterChannelGroup",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ChannelGroup"
+          }
+        }
+      },
+      {
+        "name": "BookingContextMarketSegment",
+        "boundFilter": "BookingFilterMarketSegment",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "MarketSegment"
+          }
+        }
+      },
+      {
+        "name": "BookingContextDistributionChannel",
+        "boundFilter": "BookingFilterDistributionChannel",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "DistributionChannel"
+          }
+        }
+      },
+      {
+        "name": "BookingContextReservedRoom",
+        "boundFilter": "BookingFilterReservedRoom",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ReservedRoom"
+          }
+        }
+      },
+      {
+        "name": "BookingContextAssignedRoom",
+        "boundFilter": "BookingFilterAssignedRoom",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "AssignedRoom"
+          }
+        }
+      },
+      {
+        "name": "BookingContextStatus",
+        "boundFilter": "BookingFilterStatus",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Status"
+          }
+        }
+      },
+      {
+        "name": "BookingContextCustomerType",
+        "boundFilter": "BookingFilterCustomerType",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "CustomerType"
+          }
+        }
+      },
+      {
+        "name": "BookingContextCountry",
+        "boundFilter": "BookingFilterCountry",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Country"
+          }
+        }
+      },
+      {
+        "name": "BookingContextYear",
+        "boundFilter": "BookingFilterYear",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "Year"
+          }
+        }
+      },
+      {
+        "name": "BookingContextYearMonth",
+        "boundFilter": "BookingFilterYearMonth",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "YearMonth"
+          }
+        }
+      },
+      {
+        "name": "BookingContextArrivalDate",
+        "boundFilter": "BookingFilterArrivalDate",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ArrivalDate"
+          }
+        }
+      },
+      {
+        "name": "BookingContextBookingID",
+        "boundFilter": "BookingFilterBookingID",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "BookingID"
+          }
+        }
+      },
+      {
+        "name": "BookingContextLeadBand",
+        "boundFilter": "BookingFilterLeadBand",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "LeadBand"
+          }
+        }
+      },
+      {
+        "name": "BookingContextChannelStatus",
+        "boundFilter": "BookingFilterChannelStatus",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "ChannelStatus"
+          }
+        }
+      },
+      {
+        "name": "BookingContextRoomChanged",
+        "boundFilter": "BookingFilterRoomChanged",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Bookings"
+              }
+            },
+            "Property": "RoomChanged"
+          }
+        }
+      }
+    ]
+  },
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F1E8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "type": "Drillthrough",
+  "visualInteractions": [
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual15",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual16",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual17",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual18",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual06",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual07",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual08",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual09",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual10",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual11",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual12",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual13",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual15",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual16",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual17",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual18",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "BookingContainsSearch",
+      "target": "DetailsVisual19",
+      "type": "DataFilter"
+    },
+    {
+      "source": "BookingContainsSearch",
+      "target": "DetailsVisual20",
+      "type": "DataFilter"
+    },
+    {
+      "source": "BookingContainsSearch",
+      "target": "DetailsVisual21",
+      "type": "DataFilter"
+    },
+    {
+      "source": "BookingContainsSearch",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual11",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual20",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual19",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual21",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual10",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual09",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual07",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual06",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual08",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual12",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    },
+    {
+      "source": "DetailsVisual13",
+      "target": "DetailsNoShowRate",
+      "type": "DataFilter"
+    }
+  ]
+}

@@ -16,6 +16,7 @@ A web app for planning and writing stories in English and Thai. It has a chapter
 
 | Project | What it does | Tools |
 | --- | --- | --- |
+| [Hotel Booking Insights](Hotel%20Booking%20Insights/) ([live report](https://app.powerbi.com/view?r=eyJrIjoiNjNkMGM2ZDEtYWFmZC00NTljLTgzYmMtYTVhNTllZTZlODY5IiwidCI6IjliYzU4NWY5LWE4YjgtNDMxYy05MDEzLWVmYTdiMmI0MGNkZiIsImMiOjEwfQ%3D%3D)) | Shows booking channels, rooms, cancellations and period comparisons for 119,390 bookings | Power BI, DAX |
 | [Credit Card Approval Prediction](Credit%20Card%20Approval%20Prediction/) | Predicts which customers will pay 60+ days late, comparing application details with payment history | Python, pandas, scikit-learn |
 | [Lifestyle and Health Risk Prediction](Lifestyle%20and%20Health%20Risk%20Prediction/) | Predicts health risk from daily habits, using synthetic data | Python, scikit-learn |
 | [E-Commerce Data Analysis](E-Commerce%20Data%20Analysis/) | Six dashboards on sales, customers, products, stores, payments, and time | Tableau |

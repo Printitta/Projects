@@ -1,0 +1,231 @@
+Bookings = COALESCE(COUNTROWS(Bookings), 0)
+
+Completed Stays = CALCULATE([Bookings], KEEPFILTERS(Bookings[Status] = "Check-Out"))
+
+Canceled or No-show = CALCULATE([Bookings], KEEPFILTERS(Bookings[IsCanceled] = 1))
+
+Cancellation Rate = DIVIDE([Canceled Bookings], [Bookings])
+
+No-shows = CALCULATE([Bookings], KEEPFILTERS(Bookings[Status] = "No-Show"))
+
+Average Booked ADR = AVERAGE(Bookings[ADR])
+
+Booked Nights = SUM(Bookings[Nights])
+
+Average Stay Nights = DIVIDE([Booked Nights], [Bookings])
+
+Average Lead Days = AVERAGE(Bookings[LeadDays])
+
+Room Changes = SUM(Bookings[RoomChanged])
+
+Room Change Rate = DIVIDE([Room Changes], [Bookings])
+
+Repeat Bookings = CALCULATE([Bookings], KEEPFILTERS(Bookings[RepeatGuest] = 1))
+
+Channel Color = SWITCH(SELECTEDVALUE(Bookings[ChannelGroup]), "Online", "#4D5938", "Offline", "#8A4F36", "#353D32")
+
+Repeat Booking Rate = DIVIDE([Repeat Bookings], [Bookings])
+
+Prior Period Bookings = VAR StartDate = CALCULATE(MIN(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR EndDate = CALCULATE(MAX(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR DataStart = CALCULATE(MIN(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR DataEnd = CALCULATE(MAX(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR PriorStart = EDATE(StartDate, -12)
+VAR PriorEnd = EDATE(EndDate, -12)
+VAR Covered = NOT ISBLANK(StartDate) && PriorStart >= DataStart && PriorEnd <= DataEnd && [Bookings] > 0
+RETURN IF(Covered, CALCULATE([Bookings], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= PriorStart && Bookings[ArrivalDate] <= PriorEnd)))
+
+Prior Period Cancellation Rate = VAR StartDate = CALCULATE(MIN(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR EndDate = CALCULATE(MAX(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR DataStart = CALCULATE(MIN(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR DataEnd = CALCULATE(MAX(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR PriorStart = EDATE(StartDate, -12)
+VAR PriorEnd = EDATE(EndDate, -12)
+VAR Covered = NOT ISBLANK(StartDate) && PriorStart >= DataStart && PriorEnd <= DataEnd && [Bookings] > 0
+RETURN IF(Covered, CALCULATE([Cancellation Rate], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= PriorStart && Bookings[ArrivalDate] <= PriorEnd)))
+
+Bookings YoY Change = VAR Previous = [Prior Period Bookings]
+RETURN IF(NOT ISBLANK(Previous) && Previous > 0, DIVIDE([Bookings] - Previous, Previous))
+
+Cancellation Rate Change pp = IF(NOT ISBLANK([Prior Period Cancellation Rate]), 100 * ([Cancellation Rate] - [Prior Period Cancellation Rate]))
+
+Comparison Period Note = VAR StartDate = CALCULATE(MIN(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR EndDate = CALCULATE(MAX(Bookings[ArrivalDate]), ALLEXCEPT(Bookings, Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]))
+VAR DataStart = CALCULATE(MIN(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR DataEnd = CALCULATE(MAX(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR PriorStart = EDATE(StartDate, -12)
+VAR PriorEnd = EDATE(EndDate, -12)
+VAR Covered = NOT ISBLANK(StartDate) && PriorStart >= DataStart && PriorEnd <= DataEnd && [Bookings] > 0
+RETURN IF(Covered,
+ FORMAT(StartDate,"dd/MM/yyyy") & "–" & FORMAT(EndDate,"dd/MM/yyyy") & " vs " & FORMAT(PriorStart,"dd/MM/yyyy") & "–" & FORMAT(PriorEnd,"dd/MM/yyyy"),
+ "N/A: select Jul–Dec 2016 or Jan–Aug 2017")
+
+Largest Segment Finding = VAR TotalBookings = [Bookings]
+VAR TopSegment = TOPN(1, ADDCOLUMNS(VALUES(Bookings[MarketSegment]), "N", [Bookings]), [N], DESC, Bookings[MarketSegment], ASC)
+RETURN IF(TotalBookings=0,"No matching bookings",CONCATENATEX(TopSegment,Bookings[MarketSegment] & UNICHAR(10) & FORMAT(DIVIDE([N],TotalBookings),"0.0%")))
+
+Lead Time Finding = VAR TopBand = TOPN(1, ADDCOLUMNS(VALUES(Bookings[LeadBand]), "Rate", [Cancellation Rate], "N", [Bookings]), [Rate], DESC, [N], DESC, Bookings[LeadBand], ASC)
+RETURN IF([Bookings]=0,"No matching bookings",CONCATENATEX(TopBand,Bookings[LeadBand] & UNICHAR(10) & FORMAT([Rate],"0.0%")))
+
+Room Change Finding = IF([Bookings]=0,"No matching bookings",FORMAT([Room Changes],"#,##0") & " bookings" & UNICHAR(10) & FORMAT([Room Change Rate],"0.0%"))
+
+Bookings YoY Display = IF(ISBLANK([Bookings YoY Change]), "N/A", FORMAT([Bookings YoY Change], "+0.0%;-0.0%;0.0%"))
+
+Cancellation Change Display = IF(ISBLANK([Cancellation Rate Change pp]), "N/A", FORMAT([Cancellation Rate Change pp], "+0.0;-0.0;0.0") & " pp")
+
+Range A Valid = VAR __SelectedStart = MIN('Range A'[Date])
+VAR __SelectedEnd = MAX('Range A'[Date])
+VAR __CoverageStart = CALCULATE(MIN(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR __CoverageEnd = CALCULATE(MAX(Bookings[ArrivalDate]), REMOVEFILTERS())
+RETURN IF(ISBLANK(__SelectedStart) || ISBLANK(__SelectedEnd), FALSE(), __SelectedStart <= __SelectedEnd && __SelectedStart >= __CoverageStart && __SelectedEnd <= __CoverageEnd)
+
+Range A Bookings = VAR StartDate = MIN('Range A'[Date])
+VAR EndDate = MAX('Range A'[Date])
+RETURN IF([Range A Valid], CALCULATE([Bookings], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range A Canceled = VAR StartDate = MIN('Range A'[Date])
+VAR EndDate = MAX('Range A'[Date])
+RETURN IF([Range A Valid], CALCULATE([Canceled Bookings], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range A Cancellation Rate = DIVIDE([Range A Canceled], [Range A Bookings])
+
+Range A Days = IF([Range A Valid], DATEDIFF(MIN('Range A'[Date]), MAX('Range A'[Date]), DAY)+1)
+
+Range A Display = IF(NOT [Range A Valid], "Invalid dates", SWITCH(SELECTEDVALUE('Comparison Metrics'[Metric]),
+"Days", FORMAT([Range A Days],"#,##0"),
+"Bookings", FORMAT([Range A Bookings],"#,##0"),
+"Completed stays", FORMAT([Range A Completed Stays],"#,##0"),
+"Canceled bookings", FORMAT([Range A Canceled],"#,##0"),
+"No-shows", FORMAT([Range A No-shows],"#,##0"),
+"Completed-stay rate", IF(ISBLANK([Range A Completed Stay Rate]),"N/A",FORMAT([Range A Completed Stay Rate],"0.0%")),
+"Cancellation rate", IF(ISBLANK([Range A Cancellation Rate]),"N/A",FORMAT([Range A Cancellation Rate],"0.0%")),
+"No-show rate", IF(ISBLANK([Range A No-show Rate]),"N/A",FORMAT([Range A No-show Rate],"0.0%"))))
+
+Range B Valid = VAR __SelectedStart = MIN('Range B'[Date])
+VAR __SelectedEnd = MAX('Range B'[Date])
+VAR __CoverageStart = CALCULATE(MIN(Bookings[ArrivalDate]), REMOVEFILTERS())
+VAR __CoverageEnd = CALCULATE(MAX(Bookings[ArrivalDate]), REMOVEFILTERS())
+RETURN IF(ISBLANK(__SelectedStart) || ISBLANK(__SelectedEnd), FALSE(), __SelectedStart <= __SelectedEnd && __SelectedStart >= __CoverageStart && __SelectedEnd <= __CoverageEnd)
+
+Range B Bookings = VAR StartDate = MIN('Range B'[Date])
+VAR EndDate = MAX('Range B'[Date])
+RETURN IF([Range B Valid], CALCULATE([Bookings], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range B Canceled = VAR StartDate = MIN('Range B'[Date])
+VAR EndDate = MAX('Range B'[Date])
+RETURN IF([Range B Valid], CALCULATE([Canceled Bookings], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range B Cancellation Rate = DIVIDE([Range B Canceled], [Range B Bookings])
+
+Range B Days = IF([Range B Valid], DATEDIFF(MIN('Range B'[Date]), MAX('Range B'[Date]), DAY)+1)
+
+Range B Display = IF(NOT [Range B Valid], "Invalid dates", SWITCH(SELECTEDVALUE('Comparison Metrics'[Metric]),
+"Days", FORMAT([Range B Days],"#,##0"),
+"Bookings", FORMAT([Range B Bookings],"#,##0"),
+"Completed stays", FORMAT([Range B Completed Stays],"#,##0"),
+"Canceled bookings", FORMAT([Range B Canceled],"#,##0"),
+"No-shows", FORMAT([Range B No-shows],"#,##0"),
+"Completed-stay rate", IF(ISBLANK([Range B Completed Stay Rate]),"N/A",FORMAT([Range B Completed Stay Rate],"0.0%")),
+"Cancellation rate", IF(ISBLANK([Range B Cancellation Rate]),"N/A",FORMAT([Range B Cancellation Rate],"0.0%")),
+"No-show rate", IF(ISBLANK([Range B No-show Rate]),"N/A",FORMAT([Range B No-show Rate],"0.0%"))))
+
+Comparison Bookings Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A Bookings]-[Range B Bookings],[Range B Bookings]))
+
+Comparison Canceled Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A Canceled]-[Range B Canceled],[Range B Canceled]))
+
+Comparison Rate Change = IF(NOT ISBLANK([Range A Cancellation Rate]) && NOT ISBLANK([Range B Cancellation Rate]), DIVIDE([Range A Cancellation Rate]-[Range B Cancellation Rate],[Range B Cancellation Rate]))
+
+Comparison Change Display = VAR __Metric = SELECTEDVALUE('Comparison Metrics'[Metric])
+VAR __Change = SWITCH(__Metric,"Bookings",[Comparison Bookings Change],"Completed stays",[Comparison Completed Stays Change],"Canceled bookings",[Comparison Canceled Change],"No-shows",[Comparison No-shows Change],"Completed-stay rate",[Comparison Completed Stay Rate Change],"Cancellation rate",[Comparison Rate Change],"No-show rate",[Comparison No-show Rate Change])
+RETURN IF(__Metric="Days","—",IF(ISBLANK(__Change),"N/A",FORMAT(__Change,"+0.0%;-0.0%;0.0%")))
+
+Comparison Guidance = IF(NOT [Range A Valid] || NOT [Range B Valid],"Choose two valid ranges within 01/07/2015–31/08/2017.",
+IF([Range A Days] <> [Range B Days],"Period lengths differ. Booking counts are period totals. Change (%) uses the comparison period as the baseline.","Change (%) uses the comparison period as the baseline. Hotel, status and other non-date filters apply to both ranges."))
+
+Room Match Rate = DIVIDE(CALCULATE([Bookings], KEEPFILTERS(Bookings[RoomChanged] = 0)), [Bookings])
+
+Matrix Booking Count = [Bookings]
+
+Range A Completed Stays = VAR __SelectedStart = MIN('Range A'[Date])
+VAR __SelectedEnd = MAX('Range A'[Date])
+RETURN IF([Range A Valid], CALCULATE([Completed Stays], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= __SelectedStart && Bookings[ArrivalDate] <= __SelectedEnd)))
+
+Range A Booked ADR = VAR __SelectedStart = MIN('Range A'[Date])
+VAR __SelectedEnd = MAX('Range A'[Date])
+RETURN IF([Range A Valid], CALCULATE([Average Booked ADR], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= __SelectedStart && Bookings[ArrivalDate] <= __SelectedEnd)))
+
+Range A Monthly Bookings = VAR __SelectedStart = MIN('Range A'[Date])
+VAR __SelectedEnd = MAX('Range A'[Date])
+VAR __MonthKey = SELECTEDVALUE(Bookings[YearMonth])
+VAR __MonthStart = IF(NOT ISBLANK(__MonthKey), DATE(VALUE(LEFT(__MonthKey,4)),VALUE(RIGHT(__MonthKey,2)),1))
+RETURN IF(NOT [Range A Valid], BLANK(),
+ IF(ISBLANK(__MonthKey), [Range A Bookings],
+ IF(__MonthStart > __SelectedEnd || EOMONTH(__MonthStart,0) < __SelectedStart, BLANK(),
+ CALCULATE([Bookings], REMOVEFILTERS(Bookings[Year],Bookings[YearMonth],Bookings[ArrivalDate]),
+ FILTER(ALL(Bookings[Year],Bookings[YearMonth],Bookings[ArrivalDate]),Bookings[ArrivalDate]>=__SelectedStart && Bookings[ArrivalDate]<=__SelectedEnd && Bookings[YearMonth]=__MonthKey)))))
+
+Channel Selection Text = VAR __Channels = VALUES(Bookings[ChannelGroup])
+VAR __Statuses = VALUES(Bookings[Status])
+VAR __AllChannels = CALCULATE(DISTINCTCOUNT(Bookings[ChannelGroup]), REMOVEFILTERS(Bookings))
+VAR __AllStatuses = CALCULATE(DISTINCTCOUNT(Bookings[Status]), REMOVEFILTERS(Bookings))
+VAR __ChannelText = IF(COUNTROWS(__Channels) = __AllChannels, "All", CONCATENATEX(__Channels, Bookings[ChannelGroup], ", ", Bookings[ChannelGroup], ASC))
+VAR __StatusText = IF(COUNTROWS(__Statuses) = __AllStatuses, "All", CONCATENATEX(__Statuses, Bookings[Status], ", ", Bookings[Status], ASC))
+RETURN
+IF([Bookings] = 0, "No matching bookings", "Channel: " & __ChannelText & UNICHAR(10) & "Status: " & __StatusText)
+
+Canceled Bookings = CALCULATE([Bookings], KEEPFILTERS(Bookings[Status] = "Canceled"))
+
+No-show Rate = DIVIDE([No-shows], [Bookings])
+
+Completed Stay Rate = DIVIDE([Completed Stays], [Bookings])
+
+Range A No-shows = VAR StartDate = MIN('Range A'[Date])
+VAR EndDate = MAX('Range A'[Date])
+RETURN IF([Range A Valid], CALCULATE([No-shows], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range A No-show Rate = DIVIDE([Range A No-shows], [Range A Bookings])
+
+Range A Completed Stay Rate = DIVIDE([Range A Completed Stays], [Range A Bookings])
+
+Range B No-shows = VAR StartDate = MIN('Range B'[Date])
+VAR EndDate = MAX('Range B'[Date])
+RETURN IF([Range B Valid], CALCULATE([No-shows], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range B No-show Rate = DIVIDE([Range B No-shows], [Range B Bookings])
+
+Range B Completed Stays = VAR StartDate = MIN('Range B'[Date])
+VAR EndDate = MAX('Range B'[Date])
+RETURN IF([Range B Valid], CALCULATE([Completed Stays], REMOVEFILTERS(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), FILTER(ALL(Bookings[Year], Bookings[YearMonth], Bookings[ArrivalDate]), Bookings[ArrivalDate] >= StartDate && Bookings[ArrivalDate] <= EndDate)))
+
+Range B Completed Stay Rate = DIVIDE([Range B Completed Stays], [Range B Bookings])
+
+Comparison No-shows Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A No-shows]-[Range B No-shows],[Range B No-shows]))
+
+Comparison No-show Rate Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A No-show Rate]-[Range B No-show Rate],[Range B No-show Rate]))
+
+Comparison Completed Stays Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A Completed Stays]-[Range B Completed Stays],[Range B Completed Stays]))
+
+Comparison Completed Stay Rate Change = IF([Range A Valid] && [Range B Valid], DIVIDE([Range A Completed Stay Rate]-[Range B Completed Stay Rate],[Range B Completed Stay Rate]))
+
+Market Segments in Selection = IF([Bookings]=0,"No matching bookings",CONCATENATEX(VALUES(Bookings[MarketSegment]), Bookings[MarketSegment], ", ", Bookings[MarketSegment], ASC))
+
+
+Comparison Change Color =
+VAR __Metric = SELECTEDVALUE('Comparison Metrics'[Metric])
+VAR __Change = SWITCH(__Metric,
+    "Bookings", [Comparison Bookings Change],
+    "Completed stays", [Comparison Completed Stays Change],
+    "Canceled bookings", [Comparison Canceled Change],
+    "No-shows", [Comparison No-shows Change],
+    "Completed-stay rate", [Comparison Completed Stay Rate Change],
+    "Cancellation rate", [Comparison Rate Change],
+    "No-show rate", [Comparison No-show Rate Change])
+VAR __Direction = SWITCH(TRUE(),
+    __Metric IN {"Bookings", "Completed stays", "Completed-stay rate"}, 1,
+    __Metric IN {"Canceled bookings", "No-shows", "Cancellation rate", "No-show rate"}, -1,
+    0)
+RETURN SWITCH(TRUE(),
+    __Direction = 0 || ISBLANK(__Change) || ROUND(__Change * 100, 1) = 0, "#6A675C",
+    __Change * __Direction > 0, "#2E7D32",
+    __Change * __Direction < 0, "#B23B3B",
+    "#6A675C")

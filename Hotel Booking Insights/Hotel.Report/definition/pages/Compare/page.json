@@ -1,0 +1,196 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "Compare",
+  "displayName": "Compare periods",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F1E8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "RangeAPicker",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeBPicker",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual06",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual07",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual10",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual11",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual12",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual13",
+      "target": "RangeComparisonSummary",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeAPicker",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeBPicker",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual06",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual07",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual10",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual11",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual12",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual13",
+      "target": "BookingsComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeAPicker",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeBPicker",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual06",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual07",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual10",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual11",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual12",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual13",
+      "target": "RatesComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeAPicker",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RangeBPicker",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual06",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual07",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual10",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual11",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual12",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    },
+    {
+      "source": "CompareVisual13",
+      "target": "NoShowComparisonChart",
+      "type": "DataFilter"
+    }
+  ]
+}
