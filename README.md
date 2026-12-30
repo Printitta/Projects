@@ -26,12 +26,6 @@ A web app for planning and writing stories in English and Thai. It has a chapter
 
 See all my interactive dashboards on [Tableau Public](https://public.tableau.com/app/profile/printitta.tangpongsirikul/vizzes).
 
-## AI chatbot
-
-| Project | What it does | Tools |
-| --- | --- | --- |
-| [Skincare Product Recommendation Chatbot](Skincare%20Product%20Recommendation%20Chatbot/) | Recommends products from a live product sheet | Voiceflow, Make.com, Google Sheets, GPT |
-
 ## University projects
 
 | Project | What it does | Tools |
