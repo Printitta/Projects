@@ -16,6 +16,7 @@ A web app for planning and writing stories in English and Thai. It has a chapter
 
 | Project | What it does | Tools |
 | --- | --- | --- |
+| [Olist Delivery and Reviews Analysis](Olist%20Delivery%20and%20Reviews%20Analysis/) ([live report](https://app.powerbi.com/view?r=eyJrIjoiYWM4NTEwYjEtZDc1ZC00YzZmLThjZmUtM2I3ZTc4ZDU1ZjUyIiwidCI6IjliYzU4NWY5LWE4YjgtNDMxYy05MDEzLWVmYTdiMmI0MGNkZiIsImMiOjEwfQ%3D%3D)) | Shows how late deliveries are linked to reviews, and which routes and sellers to check first, for 96,470 delivered orders | MySQL, Python, Power BI |
 | [Hotel Booking Insights](Hotel%20Booking%20Insights/) ([live report](https://app.powerbi.com/view?r=eyJrIjoiNjNkMGM2ZDEtYWFmZC00NTljLTgzYmMtYTVhNTllZTZlODY5IiwidCI6IjliYzU4NWY5LWE4YjgtNDMxYy05MDEzLWVmYTdiMmI0MGNkZiIsImMiOjEwfQ%3D%3D)) | Shows booking channels, rooms, cancellations and period comparisons for 119,390 bookings | Power BI, DAX |
 | [Credit Card Approval Prediction](Credit%20Card%20Approval%20Prediction/) | Predicts which customers will pay 60+ days late, comparing application details with payment history | Python, pandas, scikit-learn |
 | [Lifestyle and Health Risk Prediction](Lifestyle%20and%20Health%20Risk%20Prediction/) | Predicts health risk from daily habits, using synthetic data | Python, scikit-learn |
