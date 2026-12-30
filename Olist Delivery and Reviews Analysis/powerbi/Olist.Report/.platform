@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Olist Delivery 16x9"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9e11dd8b-f175-5187-97fa-a77b42ab283d"
+  }
+}

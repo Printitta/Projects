@@ -1,0 +1,31 @@
+{
+  "name": "Olist | Delivery & Customer Experience",
+  "dataColors": [
+    "#16756B",
+    "#C85844",
+    "#B88E40",
+    "#8B9993",
+    "#729B8A",
+    "#B58379"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#193B3A",
+  "tableAccent": "#16756B",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#193B3A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#667874"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#193B3A"
+    },
+    "header": {
+      "fontFace": "Segoe UI"
+    }
+  }
+}

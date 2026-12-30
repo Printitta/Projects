@@ -1,0 +1,186 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "Fix",
+  "displayName": "Where to investigate",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F0'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "FixOrderCount",
+      "target": "FixLateCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixOrderCount",
+      "target": "FixLateValue",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixOrderCount",
+      "target": "RoutePriority",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixOrderCount",
+      "target": "HandoverShare",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixOrderCount",
+      "target": "SellerFollowup",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateCount",
+      "target": "FixOrderCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateCount",
+      "target": "FixLateValue",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateCount",
+      "target": "RoutePriority",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateCount",
+      "target": "HandoverShare",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateCount",
+      "target": "SellerFollowup",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateValue",
+      "target": "FixOrderCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateValue",
+      "target": "FixLateCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateValue",
+      "target": "RoutePriority",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateValue",
+      "target": "HandoverShare",
+      "type": "NoFilter"
+    },
+    {
+      "source": "FixLateValue",
+      "target": "SellerFollowup",
+      "type": "NoFilter"
+    },
+    {
+      "source": "RoutePriority",
+      "target": "FixOrderCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "RoutePriority",
+      "target": "FixLateCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "RoutePriority",
+      "target": "FixLateValue",
+      "type": "NoFilter"
+    },
+    {
+      "source": "RoutePriority",
+      "target": "HandoverShare",
+      "type": "DataFilter"
+    },
+    {
+      "source": "RoutePriority",
+      "target": "SellerFollowup",
+      "type": "DataFilter"
+    },
+    {
+      "source": "HandoverShare",
+      "target": "FixOrderCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "HandoverShare",
+      "target": "FixLateCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "HandoverShare",
+      "target": "FixLateValue",
+      "type": "NoFilter"
+    },
+    {
+      "source": "HandoverShare",
+      "target": "RoutePriority",
+      "type": "NoFilter"
+    },
+    {
+      "source": "HandoverShare",
+      "target": "SellerFollowup",
+      "type": "NoFilter"
+    },
+    {
+      "source": "SellerFollowup",
+      "target": "FixOrderCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "SellerFollowup",
+      "target": "FixLateCount",
+      "type": "NoFilter"
+    },
+    {
+      "source": "SellerFollowup",
+      "target": "FixLateValue",
+      "type": "NoFilter"
+    },
+    {
+      "source": "SellerFollowup",
+      "target": "RoutePriority",
+      "type": "NoFilter"
+    },
+    {
+      "source": "SellerFollowup",
+      "target": "HandoverShare",
+      "type": "NoFilter"
+    }
+  ]
+}

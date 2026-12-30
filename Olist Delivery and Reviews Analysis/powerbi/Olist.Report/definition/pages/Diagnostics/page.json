@@ -1,0 +1,66 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.2.0/schema.json",
+  "name": "Diagnostics",
+  "displayName": "Delivery diagnostics",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F5F5F0'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "DeliveryStages",
+      "target": "PromiseComparison",
+      "type": "NoFilter"
+    },
+    {
+      "source": "DeliveryStages",
+      "target": "OnTimeCategories",
+      "type": "NoFilter"
+    },
+    {
+      "source": "PromiseComparison",
+      "target": "DeliveryStages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "PromiseComparison",
+      "target": "OnTimeCategories",
+      "type": "NoFilter"
+    },
+    {
+      "source": "OnTimeCategories",
+      "target": "DeliveryStages",
+      "type": "NoFilter"
+    },
+    {
+      "source": "OnTimeCategories",
+      "target": "PromiseComparison",
+      "type": "NoFilter"
+    }
+  ]
+}

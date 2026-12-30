@@ -1,0 +1,749 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Orders\",\"Categories\",\"DataFolder\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ],
+        "description": "Actual Parallels shared-folder path for this project. Ends with a backslash. Change this parameter if moving the project.",
+        "expression": "\"\\\\mac\\Home\\Desktop\\Portfolio\\Projects\\Olist Delivery and Reviews Analysis\\data\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "fce00c43-b135-5431-9cfc-3fa2474ac4e9"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "60b8982c-f890-5b8b-97e6-198cb8b3781e",
+        "fromColumn": "order_id",
+        "fromTable": "Categories",
+        "toColumn": "order_id",
+        "toTable": "Orders"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Orders",
+        "columns": [
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "isKey": true,
+            "lineageTag": "b0c5d2ee-dd02-5096-8be0-cb8e1e5441da",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_state",
+            "dataType": "string",
+            "lineageTag": "ee87bdbe-546f-58f1-baf9-95214a0335e4",
+            "sourceColumn": "customer_state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "seller_id",
+            "dataType": "string",
+            "lineageTag": "c52d63bf-b131-54c0-9230-c0ecf1b11dfc",
+            "sourceColumn": "seller_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "seller_state",
+            "dataType": "string",
+            "lineageTag": "0204b470-30ee-543c-8d99-f3f4a9ba7796",
+            "sourceColumn": "seller_state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purchased_at",
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd hh:nn",
+            "lineageTag": "931c2597-4867-5f26-947b-35fec4d9c5c0",
+            "sourceColumn": "purchased_at",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "handed_to_carrier_at",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "lineageTag": "17e9b11a-b519-5d54-87c8-3901018131b3",
+            "sourceColumn": "handed_to_carrier_at",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "shipping_limit_at",
+            "dataType": "dateTime",
+            "isHidden": true,
+            "lineageTag": "10ae1810-d9a3-5eec-8e75-35858cd7e70a",
+            "sourceColumn": "shipping_limit_at",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delivered_at",
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd hh:nn",
+            "lineageTag": "23ddd405-a557-56a0-8db4-ee4425393a9e",
+            "sourceColumn": "delivered_at",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "estimated_delivery_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "lineageTag": "5b81e4f9-16cd-594e-a57e-1b273c719f31",
+            "sourceColumn": "estimated_delivery_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_late",
+            "dataType": "int64",
+            "lineageTag": "10a26960-e7db-5273-a7de-25d11370593f",
+            "sourceColumn": "days_late",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_late",
+            "dataType": "int64",
+            "lineageTag": "f6b5617b-7199-5ac1-ae28-0d34efb22db9",
+            "sourceColumn": "is_late",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "seller_missed_deadline",
+            "dataType": "int64",
+            "lineageTag": "cc30e8fd-f837-5dee-a871-94fd93b2ca70",
+            "sourceColumn": "seller_missed_deadline",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "item_count",
+            "dataType": "int64",
+            "lineageTag": "fc82c18c-5d79-58e1-92ed-34f3544d7865",
+            "sourceColumn": "item_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "seller_count",
+            "dataType": "int64",
+            "lineageTag": "48b1ee1e-7fe9-5d11-8e41-49df55a76203",
+            "sourceColumn": "seller_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "item_value",
+            "dataType": "decimal",
+            "lineageTag": "8b742fb7-38e2-5f19-8e98-1f6d87be51e7",
+            "sourceColumn": "item_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "freight_value",
+            "dataType": "decimal",
+            "lineageTag": "5d64d45e-97ff-52fd-adc8-48de45ca032c",
+            "sourceColumn": "freight_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "review_score",
+            "dataType": "int64",
+            "lineageTag": "bd9ad2de-3cab-5030-9239-97deda041331",
+            "sourceColumn": "review_score",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delay_order",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "15f0c75a-d074-5f9b-b15e-d0c4dc141a34",
+            "sourceColumn": "delay_order",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delay_group",
+            "dataType": "string",
+            "lineageTag": "a3c248d6-3e79-54b2-8483-05a2dcc92f9b",
+            "sortByColumn": "delay_order",
+            "sourceColumn": "delay_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "route",
+            "dataType": "string",
+            "lineageTag": "df4801d2-39a2-509c-845a-2868b6240447",
+            "sourceColumn": "route",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "handover",
+            "dataType": "string",
+            "lineageTag": "b7752eda-0ff4-5a35-a151-35e39d57e079",
+            "sourceColumn": "handover",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purchase_month",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "mmm yyyy",
+            "lineageTag": "b7ccaa89-c0c8-5be4-a26c-61e6bd427dda",
+            "sourceColumn": "purchase_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "seller",
+            "dataType": "string",
+            "lineageTag": "aba3af22-e6c1-50a7-bb3e-d299c70d900a",
+            "sourceColumn": "seller",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "stage_valid",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "4e77ec61-2e1e-5fa1-ae0f-d28f25b50d09",
+            "sourceColumn": "stage_valid",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promise_valid",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "24e35eea-bb46-535b-8b7c-1752c2d8e46d",
+            "sourceColumn": "promise_valid",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_to_handover",
+            "dataType": "double",
+            "lineageTag": "44224ed0-78f0-5dbf-beef-fbabb060d092",
+            "sourceColumn": "days_to_handover",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_in_transit",
+            "dataType": "double",
+            "lineageTag": "ec37a765-1f29-596a-bc9f-22c1cf23221b",
+            "sourceColumn": "days_in_transit",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promised_days",
+            "dataType": "int64",
+            "lineageTag": "4bbf3669-809c-5d37-b623-4756b5d4cced",
+            "sourceColumn": "promised_days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual_days",
+            "dataType": "int64",
+            "lineageTag": "eee8b5c7-3834-57f4-80fc-fa8b806e025c",
+            "sourceColumn": "actual_days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promise_gap",
+            "dataType": "int64",
+            "lineageTag": "6dbf0844-591b-51d1-9c9d-f7028637bd18",
+            "sourceColumn": "promise_gap",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delivery_status",
+            "dataType": "string",
+            "lineageTag": "9b7581f4-3c89-50ac-81c1-48e205df7e3d",
+            "sortByColumn": "delivery_order",
+            "sourceColumn": "delivery_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "delivery_order",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "d0d3f601-dc7c-57e5-95cd-9fe477e7b182",
+            "sourceColumn": "delivery_order",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purchase_year",
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "7e474ef2-7185-564f-851b-0111a5578a8e",
+            "sourceColumn": "purchase_year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purchase_month_number",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "99e58e40-f0f4-5b6c-92ca-e9097bbd2d0c",
+            "sourceColumn": "purchase_month_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purchase_month_name",
+            "dataType": "string",
+            "lineageTag": "acbfed6d-5607-5891-b763-bb8781d34d8d",
+            "sortByColumn": "purchase_month_number",
+            "sourceColumn": "purchase_month_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "54057b78-f6d2-56ae-a05c-b749388b5c18",
+        "measures": [
+          {
+            "name": "Orders",
+            "description": "Delivered orders",
+            "displayFolder": "Delivery performance",
+            "expression": "COUNTROWS(Orders)",
+            "formatString": "#,0",
+            "lineageTag": "c9718e9c-1be9-5e30-91df-4d9a67a373d9"
+          },
+          {
+            "name": "Late Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Orders], KEEPFILTERS(Orders[is_late] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "80e5a381-607a-5768-83a2-4ae3db6d5a32"
+          },
+          {
+            "name": "Late Rate",
+            "description": "Delivered after the estimated date",
+            "displayFolder": "Delivery performance",
+            "expression": "DIVIDE([Late Orders] + 0, [Orders])",
+            "formatString": "0.0%",
+            "lineageTag": "a0369a6a-9e8c-515e-80bb-b309045edd18"
+          },
+          {
+            "name": "Reviewed Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "COUNT(Orders[review_score])",
+            "formatString": "#,0",
+            "lineageTag": "c5eca8dc-b180-57ce-899a-09240c84d8f2"
+          },
+          {
+            "name": "Average Review",
+            "displayFolder": "Delivery performance",
+            "expression": "AVERAGE(Orders[review_score])",
+            "formatString": "0.00",
+            "lineageTag": "7e301678-20b9-5d45-af51-69ce5cbb12f6"
+          },
+          {
+            "name": "Low Review Share",
+            "description": "Share of reviewed orders with 1-2 stars",
+            "displayFolder": "Reviews",
+            "expression": "DIVIDE(CALCULATE([Reviewed Orders], KEEPFILTERS(Orders[review_score] >= 1 && Orders[review_score] <= 2)) + 0, [Reviewed Orders])",
+            "formatString": "0.0%",
+            "lineageTag": "471045f0-6bd7-5ee3-9b00-f248c8968964"
+          },
+          {
+            "name": "Average Review On Time",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Average Review], KEEPFILTERS(Orders[is_late] = 0))",
+            "formatString": "0.00",
+            "lineageTag": "146e0c58-ba10-5032-b863-1a13b5121054"
+          },
+          {
+            "name": "Average Review Late",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Average Review], KEEPFILTERS(Orders[is_late] = 1))",
+            "formatString": "0.00",
+            "lineageTag": "4e21eab9-60c7-5b43-808b-9632999355f0"
+          },
+          {
+            "name": "Item Value",
+            "displayFolder": "Delivery performance",
+            "expression": "SUM(Orders[item_value])",
+            "formatString": "R$ #,0",
+            "lineageTag": "f1639f43-66d7-5b0a-abb8-33196174cfd2"
+          },
+          {
+            "name": "Late Item Value",
+            "description": "Value of affected orders, not money lost",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Item Value], KEEPFILTERS(Orders[is_late] = 1))",
+            "formatString": "R$ #,0",
+            "lineageTag": "a2eb8155-756b-5b6d-a226-22d11f8f16cb"
+          },
+          {
+            "name": "Late Value Share",
+            "displayFolder": "Delivery performance",
+            "expression": "DIVIDE([Late Item Value] + 0, [Item Value])",
+            "formatString": "0.0%",
+            "lineageTag": "1fa143ec-9754-53d3-9825-6164b257ddb6"
+          },
+          {
+            "name": "State Late Rate",
+            "description": "States with 1,000+ orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Orders] >= 1000, [Late Rate])",
+            "formatString": "0.0%",
+            "lineageTag": "a631d824-e6e4-58db-bc0a-e401420051ae"
+          },
+          {
+            "name": "Monthly Late Rate",
+            "description": "Months with 500+ orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Orders] >= 500, [Late Rate])",
+            "formatString": "0.0%",
+            "lineageTag": "1159cd66-874d-5cd3-8c13-5c1060c963d2"
+          },
+          {
+            "name": "Single Seller Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Orders], KEEPFILTERS(Orders[seller_count] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "87789f5c-89df-58d7-9077-860f1b91746e"
+          },
+          {
+            "name": "Single Seller Late Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "CALCULATE([Late Orders], KEEPFILTERS(Orders[seller_count] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "5e73af81-0c53-5407-80ee-fa3c758f7d77"
+          },
+          {
+            "name": "Route Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 200, [Single Seller Orders])",
+            "formatString": "#,0",
+            "lineageTag": "b35161be-4bc2-522b-a5f8-b5a040a6feed"
+          },
+          {
+            "name": "Route Late Orders",
+            "description": "Routes with 200+ single-seller orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 200, [Single Seller Late Orders])",
+            "formatString": "#,0",
+            "lineageTag": "c742beaa-32ef-5265-89a2-2432826240ab"
+          },
+          {
+            "name": "Route Late Rate",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 200, DIVIDE([Single Seller Late Orders] + 0, [Single Seller Orders]))",
+            "formatString": "0.0%",
+            "lineageTag": "fa087f05-7178-5b12-8795-70094c666570"
+          },
+          {
+            "name": "Late Single Seller Share",
+            "displayFolder": "Delivery performance",
+            "expression": "DIVIDE([Single Seller Late Orders], CALCULATE([Single Seller Late Orders], REMOVEFILTERS(Orders[handover])))",
+            "formatString": "0.0%",
+            "lineageTag": "ccee26cb-7d60-5036-88d5-a3efc6a4dfee"
+          },
+          {
+            "name": "Seller Orders",
+            "description": "Sellers with 50+ single-seller orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 50, [Single Seller Orders])",
+            "formatString": "#,0",
+            "lineageTag": "399fe701-3572-589f-902b-2498b8ce27f4"
+          },
+          {
+            "name": "Seller Late Orders",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 50, [Single Seller Late Orders])",
+            "formatString": "#,0",
+            "lineageTag": "c998d901-7d6e-5502-aa02-9dc6fa497d8c"
+          },
+          {
+            "name": "Seller Late After Missed Deadline",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 50, CALCULATE([Single Seller Late Orders], KEEPFILTERS(Orders[seller_missed_deadline] = 1)))",
+            "formatString": "#,0",
+            "lineageTag": "03cd7a1a-e212-59d6-8eb7-709a11459f01"
+          },
+          {
+            "name": "Seller Late Rate",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 50, DIVIDE([Single Seller Late Orders] + 0, [Single Seller Orders]))",
+            "formatString": "0.0%",
+            "lineageTag": "59c69450-a3dc-5b6a-bdc0-e19ef13a3b14"
+          },
+          {
+            "name": "Seller Average Review",
+            "displayFolder": "Delivery performance",
+            "expression": "IF([Single Seller Orders] >= 50, CALCULATE([Average Review], KEEPFILTERS(Orders[seller_count] = 1)))",
+            "formatString": "0.00",
+            "lineageTag": "cdc9f716-87b7-5fe0-abe6-97c5451dfe0d"
+          },
+          {
+            "name": "Category On Time Low Review Share",
+            "description": "On-time orders only; categories with 500+ reviewed orders",
+            "displayFolder": "Categories",
+            "expression": "IF([Category Reviewed On Time] >= 500 && SELECTEDVALUE(Categories[category]) <> \"unknown\", DIVIDE([Category Low Reviews On Time] + 0, [Category Reviewed On Time]))",
+            "formatString": "0.0%",
+            "lineageTag": "f99e5bfb-e2e0-5ade-9415-2591249a4e74"
+          },
+          {
+            "name": "Category Reviewed On Time",
+            "displayFolder": "Categories",
+            "expression": "CALCULATE([Reviewed Orders], KEEPFILTERS(Orders[is_late] = 0), TREATAS(VALUES(Categories[order_id]), Orders[order_id]))",
+            "formatString": "#,0",
+            "lineageTag": "f0a02dbb-86ba-5b1e-b914-57edf6e177ef"
+          },
+          {
+            "name": "Category Low Reviews On Time",
+            "displayFolder": "Categories",
+            "expression": "CALCULATE([Reviewed Orders], KEEPFILTERS(Orders[is_late] = 0), KEEPFILTERS(Orders[review_score] >= 1 && Orders[review_score] <= 2), TREATAS(VALUES(Categories[order_id]), Orders[order_id]))",
+            "formatString": "#,0",
+            "lineageTag": "9ba34328-74ee-5e91-9500-f4138c3642d8"
+          },
+          {
+            "name": "On Time Low Review Share",
+            "displayFolder": "Reviews",
+            "expression": "CALCULATE([Low Review Share], KEEPFILTERS(Orders[is_late] = 0))",
+            "formatString": "0.0%",
+            "lineageTag": "281d3f24-00d0-53f8-84d2-925a51f1248f"
+          },
+          {
+            "name": "Category Unknown Reviewed",
+            "displayFolder": "Categories",
+            "expression": "CALCULATE([Category Reviewed On Time], Categories[category] = \"unknown\")",
+            "formatString": "#,0",
+            "lineageTag": "80fd5340-36a8-5cc2-8eed-e80f2781d16e"
+          },
+          {
+            "name": "Stage Eligible Orders",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "CALCULATE([Orders], KEEPFILTERS(Orders[seller_count] = 1), KEEPFILTERS(Orders[stage_valid] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "1f82f47f-64f4-5503-8d71-b5baecd8736a"
+          },
+          {
+            "name": "Stage Excluded Orders",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "[Single Seller Orders] - [Stage Eligible Orders]",
+            "formatString": "#,0",
+            "lineageTag": "8853ad1d-5b38-59ca-89e8-3b0a54c9bf1c"
+          },
+          {
+            "name": "Mean Days to Handover",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "CALCULATE(AVERAGE(Orders[days_to_handover]), KEEPFILTERS(Orders[seller_count] = 1), KEEPFILTERS(Orders[stage_valid] = 1))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "dd5a1275-ae41-5075-bf79-5e750cf3b0f9"
+          },
+          {
+            "name": "Handover Median",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "PERCENTILEX.INC(FILTER(Orders, Orders[seller_count] = 1 && Orders[stage_valid] = 1), Orders[days_to_handover], 0.5)",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "debc417a-7015-5df9-9f01-b5c5a91816d4"
+          },
+          {
+            "name": "Handover P90",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "PERCENTILEX.INC(FILTER(Orders, Orders[seller_count] = 1 && Orders[stage_valid] = 1), Orders[days_to_handover], 0.9)",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "7fb4cc13-2f71-5cca-8438-9fb0669c8c49"
+          },
+          {
+            "name": "Mean Days in Transit",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "CALCULATE(AVERAGE(Orders[days_in_transit]), KEEPFILTERS(Orders[seller_count] = 1), KEEPFILTERS(Orders[stage_valid] = 1))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "6a7085b5-7481-5204-9577-e4f17c133898"
+          },
+          {
+            "name": "Transit Median",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "PERCENTILEX.INC(FILTER(Orders, Orders[seller_count] = 1 && Orders[stage_valid] = 1), Orders[days_in_transit], 0.5)",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "ece08491-12fe-5913-8fce-0e5bee9b7b20"
+          },
+          {
+            "name": "Transit P90",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "PERCENTILEX.INC(FILTER(Orders, Orders[seller_count] = 1 && Orders[stage_valid] = 1), Orders[days_in_transit], 0.9)",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "8c7fe055-0121-50cb-8949-ad8dd87c2aa9"
+          },
+          {
+            "name": "Promise Eligible Orders",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "CALCULATE([Orders], KEEPFILTERS(Orders[promise_valid] = 1))",
+            "formatString": "#,0",
+            "lineageTag": "eb87ca06-c251-5999-aefc-e0d4d0aa36a7"
+          },
+          {
+            "name": "Promise Excluded Orders",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "[Orders] - [Promise Eligible Orders]",
+            "formatString": "#,0",
+            "lineageTag": "880cf099-cc0a-5c62-a84d-f9aa30228c7f"
+          },
+          {
+            "name": "Mean Promised Days",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "IF([Promise Eligible Orders] >= 1000, AVERAGE(Orders[promised_days]))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "861ef15f-34d1-5b15-8134-6ee79fb12abd"
+          },
+          {
+            "name": "Mean Actual Days",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "IF([Promise Eligible Orders] >= 1000, AVERAGE(Orders[actual_days]))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "edc5165b-a30a-5094-94b5-deda45569b31"
+          },
+          {
+            "name": "Mean Promise Gap",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "IF([Promise Eligible Orders] >= 1000, AVERAGE(Orders[promise_gap]))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "6723ba25-0e29-55fb-a1b0-7b0bfa8519a0"
+          },
+          {
+            "name": "Median Promise Gap",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "IF([Promise Eligible Orders] >= 1000, MEDIAN(Orders[promise_gap]))",
+            "formatString": "0.0 \"days\"",
+            "lineageTag": "a04375ce-98e9-5c59-b028-d54b8ed916c5"
+          },
+          {
+            "name": "Eligible Promise State Orders",
+            "displayFolder": "Delivery diagnostics",
+            "expression": "IF([Promise Eligible Orders] >= 1000, [Promise Eligible Orders])",
+            "formatString": "#,0",
+            "lineageTag": "2b23cd4e-f964-5849-a907-27ed8e0de1d8"
+          },
+          {
+            "name": "Late Item Value Caption",
+            "displayFolder": "Headline metrics",
+            "expression": "\"Affected item value: \" & FORMAT([Late Item Value], \"R$ #,0\")",
+            "formatString": "@",
+            "lineageTag": "e00208f4-ab74-529d-9ddb-01a8d08712bb"
+          },
+          {
+            "name": "Scope Caption",
+            "displayFolder": "Headline metrics",
+            "expression": "FORMAT([Orders], \"#,0\") & \" delivered orders | \" & IF(HASONEVALUE(Orders[purchase_month]), FORMAT(SELECTEDVALUE(Orders[purchase_month]), \"MMM yyyy\"), \"Multiple / all purchase months\") & \" | \" & IF(HASONEVALUE(Orders[customer_state]), SELECTEDVALUE(Orders[customer_state]), \"Multiple / all customer states\")",
+            "formatString": "@",
+            "lineageTag": "492a9b4c-9ee2-510d-8e34-34c08531c896"
+          },
+          {
+            "name": "Cohort Late Rate",
+            "displayFolder": "Benchmarks",
+            "expression": "CALCULATE([Late Rate], REMOVEFILTERS(Orders[customer_state]))",
+            "formatString": "0.0%",
+            "lineageTag": "56a9f2a7-b925-5124-a2e2-9a9077cda503"
+          },
+          {
+            "name": "Missing Reviews",
+            "displayFolder": "Reviews",
+            "expression": "[Orders] - [Reviewed Orders]",
+            "formatString": "#,0",
+            "lineageTag": "8d16e32e-8c52-5549-97ee-f07dea2f4a7c"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Orders",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"orders.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]),",
+                "    Blanks = Table.ReplaceValue(Source, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Source)),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {",
+                "        {\"purchased_at\", type datetime}, {\"delivered_at\", type datetime}, {\"estimated_delivery_date\", type date},",
+                "        {\"handed_to_carrier_at\", type datetime}, {\"shipping_limit_at\", type datetime},",
+                "        {\"days_late\", Int64.Type}, {\"is_late\", Int64.Type}, {\"seller_missed_deadline\", Int64.Type},",
+                "        {\"item_count\", Int64.Type}, {\"seller_count\", Int64.Type}, {\"item_value\", Currency.Type}, {\"freight_value\", Currency.Type},",
+                "        {\"review_score\", Int64.Type}, {\"stage_valid\", Int64.Type}, {\"promise_valid\", Int64.Type},",
+                "        {\"days_to_handover\", type number}, {\"days_in_transit\", type number}, {\"promised_days\", Int64.Type},",
+                "        {\"actual_days\", Int64.Type}, {\"promise_gap\", Int64.Type}, {\"delivery_order\", Int64.Type}}, \"en-US\"),",
+                "    Group = Table.AddColumn(Typed, \"delay_order\", each if [days_late] <= 0 then 1 else if [days_late] <= 3 then 2 else if [days_late] <= 7 then 3 else 4, Int64.Type),",
+                "    Label = Table.AddColumn(Group, \"delay_group\", each {\"On time or early\", \"1-3 days late\", \"4-7 days late\", \"8+ days late\"}{[delay_order] - 1}, type text),",
+                "    Route = Table.AddColumn(Label, \"route\", each if [seller_state] = null then null else [seller_state] & \" to \" & [customer_state], type text),",
+                "    Handover = Table.AddColumn(Route, \"handover\", each if [seller_missed_deadline] = null then \"Unknown\" else if [seller_missed_deadline] = 1 then \"Late\" else \"On time\", type text),",
+                "    Month = Table.AddColumn(Handover, \"purchase_month\", each Date.StartOfMonth(DateTime.Date([purchased_at])), type date),",
+                "    Seller = Table.AddColumn(Month, \"seller\", each if [seller_id] = null then null else Text.Start([seller_id], 8) & \" (\" & [seller_state] & \")\", type text),",
+                "    YearLabel = Table.AddColumn(Seller, \"purchase_year\", each Date.Year([purchase_month]), Int64.Type),",
+                "    MonthNumber = Table.AddColumn(YearLabel, \"purchase_month_number\", each Date.Month([purchase_month]), Int64.Type),",
+                "    MonthName = Table.AddColumn(MonthNumber, \"purchase_month_name\", each Date.ToText([purchase_month], \"MMM\", \"en-US\"), type text)",
+                "in",
+                "    MonthName"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Categories",
+        "columns": [
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "673aaf91-7813-573e-9352-81e100997542",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "lineageTag": "c76ffe75-8955-5780-b775-53a290f50fe7",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7bdde5ce-c0cc-5343-9c88-66b447794b64",
+        "partitions": [
+          {
+            "name": "Categories",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & \"order_categories.csv\"), [Delimiter=\",\", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"order_id\", type text}, {\"category\", type text}}),",
+                "    DistinctPairs = Table.Distinct(Typed)",
+                "in",
+                "    DistinctPairs"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
